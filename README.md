@@ -5,7 +5,7 @@ provenance records for OHC pipeline runs.
 
 First attempt at a full pipeline run combining argo and WOD data.
 
-- Input: LocalGP [run AW20261217](https://github.com/argovis/ocean_pipeline/tree/main/provenance/localGP#aw20261217)
+- Input: LocalGP [run AW20261217](https://github.com/LocalGP-grids/ocean_pipeline/tree/main/provenance/localGP#aw20261217)
 - Pipeline code:
   - localgp_ogp_ingest: https://github.com/ocean-grid-processing/localgp_ogp_ingest/releases/tag/1.1.0
   - ogp_derive: https://github.com/ocean-grid-processing/ogp_derive/releases/tag/1.1.0
