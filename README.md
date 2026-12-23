@@ -1,6 +1,20 @@
 # provenance
 provenance records for OHC pipeline runs.
 
+## 261223-AW20261217
+
+First attempt at a full pipeline run combining argo and WOD data.
+
+- Input: LocalGP [run AW20261217](https://github.com/argovis/ocean_pipeline/tree/main/provenance/localGP#aw20261217)
+- Pipeline code:
+  - localgp_ogp_ingest: https://github.com/ocean-grid-processing/localgp_ogp_ingest/releases/tag/1.1.0
+  - ogp_derive: https://github.com/ocean-grid-processing/ogp_derive/releases/tag/1.1.0
+  - ohca_ohu_ogp_emitter: https://github.com/ocean-grid-processing/ohca_ohu_ogp_emitter/releases/tag/1.0.0
+  - gcos_ogp_emitter: https://github.com/ocean-grid-processing/gcos_ogp_emitter/releases/tag/1.1.0
+  - map_ogp_emitter: https://github.com/ocean-grid-processing/map_ogp_emitter/releases/tag/1.0.0
+  - field_map_ogp_emitter: https://github.com/ocean-grid-processing/field_map_ogp_emitter/releases/tag/1.1.0 and 1.1.1; see file metadata.
+- Pipeline environment: https://github.com/ocean-grid-processing/provenance/blob/main/environments/ohc_crosscheck
+
 ## 260921-OP20260507
 
 First runs including support for intensive variables like mixed layer depth, and support for the generic field emitter.
